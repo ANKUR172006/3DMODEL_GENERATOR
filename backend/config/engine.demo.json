@@ -1,0 +1,14 @@
+{
+    "engine": {
+        "mode": "live",
+        "target_fps": 30
+    },
+    "capture": {
+        "camera_ids": [
+            0
+        ]
+    },
+    "live": {
+        "preview_grid_size": 24
+    }
+}

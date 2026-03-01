@@ -1,0 +1,13 @@
+# Ignore generated or source image assets
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.tiff
+*.svg
+
+# Python caches
+__pycache__/
+*.pyc

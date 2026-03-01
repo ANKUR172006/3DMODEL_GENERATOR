@@ -1,0 +1,37 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# GPU 3D Reconstruction Engine – Python dependencies
+# ─────────────────────────────────────────────────────────────────────────────
+#
+# Install with:
+#   pip install -r requirements.txt
+#
+# PyTorch with CUDA 11.8 (adjust cu118 → cu121 for CUDA 12.x):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+#
+# OpenCV with CUDA (optional but recommended for cv2.cuda.remap):
+#   pip install opencv-contrib-python   (CPU build – always works)
+#   OR build from source with -D WITH_CUDA=ON for GPU rectification.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Core vision / ML
+torch>=2.1.0
+torchvision>=0.16.0
+opencv-contrib-python>=4.8.0
+
+# MiDaS – downloaded automatically by torch.hub; no extra pip package needed.
+# Timm is required by DPT models:
+timm>=0.9.0
+
+# 3D geometry
+open3d>=0.18.0
+
+# System monitoring
+psutil>=5.9.0
+pynvml>=11.5.0         # NVIDIA GPU stats; optional but highly recommended
+
+# Numerical
+numpy>=1.24.0
+scipy>=1.11.0          # used internally by Open3D Poisson
+
+# Utilities
+Pillow>=10.0.0         # torchvision transform dependency
